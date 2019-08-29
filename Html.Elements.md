@@ -34,5 +34,11 @@ ul | Denota uma lista de itens ordenados | `<ul> <li> Item One </li> <li> Item T
 Elemento | Descrição | Utilização 
 ---|---|---
 button | Denota um botão que irá submeter ou resetar um formulário | `<button type="submit"> Salvar </button>`
+form | Denota o início de um formulário | `<form actions="/Salvar" method="post" > </form>` 
+input | Denota um elemento de entrada de dados do usuário | `<input type="text" name="user" />` 
+label | Denota um rótulo para um determinado elemento no formulário | `<label> Informe seu nome: </label>` 
+option | Denota uma opção a ser apresentada para o usuário | `<select> <option> Option 1 </option>  <option> Option 2 </option> </select>`
+select | Denota uma lista de opção ao usuário | `<select> <option> Option 1 </option>  <option> Option 2 </option> </select>`
+textarea | Denota uma caixa de entrada de dados com várias linhas | `<textarea> </textarea>`
 
 Consulte estes e demais elementos no link a seguir [W3Schools](https://www.w3schools.com/tags/default.asp)
