@@ -7,9 +7,8 @@ O HTML é usado para especificar e definir páginas web através de **elementos*
 <input type="text" placeholder="usuário" maxlength="128" />
 <input type="password" placeholder="senha" maxlength="128" />
 ```
-Veja no exemplo anterior, temos 2 elementos HTML input, que representam o mesmo elemento. Porém, os atributos fazem com que suas características sejam diferentes. Veja a seguir, que o primeiro é um campo de texto que comum, e o segundo é um campo de texto utilizado para informar dados sensitivos que não devem ser exibidos na tela, como senha. Veja que a diferença está no atributo `type`, que identifica que o primeiro é do tipo `text`, ou seja, dados normais alfanuméricos, e o segundo é do tipo `password`, que faz com que o conteúdo informado no input text, seja ocultado e substituído por caracteres coringa.
 
-<IMAGEM AQUI>
+Veja no exemplo anterior, temos 2 elementos HTML input, que representam o mesmo elemento. Porém, os atributos fazem com que suas características sejam diferentes. Veja a seguir, que o primeiro é um campo de texto que comum, e o segundo é um campo de texto utilizado para informar dados sensitivos que não devem ser exibidos na tela, como senha. Veja que a diferença está no atributo `type`, que identifica que o primeiro é do tipo `text`, ou seja, dados normais alfanuméricos, e o segundo é do tipo `password`, que faz com que o conteúdo informado no input text, seja ocultado e substituído por caracteres coringa.
 
 Elementos também podem ter conteúdo textual. Segue o exemplo a seguir
 
@@ -22,10 +21,24 @@ Nesse exemplo, vemos os elementos `<h1>`, `<h2>`, que representam títulos em p�
 <table>
     <thead> 
         <tr>
-            <td> Estado </td>
-            <td> País </td>
+            <th> Estado </th>
+            <th> País </th>
         </tr>
     </thead> 
+   <tbody>
+        <tr>
+            <td> São Paulo</td>
+            <td> Brasil</td>
+        </tr>
+        <tr>
+            <td> Acre </td>
+            <td> Brasil </td>
+        </tr>
+        <tr>
+            <td> Santa Catarina </td>
+            <td> Brasil </td>
+        </tr>
+   </tbody>
 </table>
 ```
 No exemplo acima, vemos que dentro da tag `<table></table>`, temos as tag `<thead></thead>`. Podemos também ter os dois tipos ao mesmo tempo também, veja:
@@ -36,4 +49,7 @@ No exemplo acima, vemos que dentro da tag `<table></table>`, temos as tag `<thea
     Text after breakline    
 </p>
 ```
+Esse é o princípio básico de toda a construção de páginas web com o HTML. Seguindo nos próximos capítulos, veremos a estrutura básica de um documento HTML, elementos que compõe cada região do documento, principais elementos na construção do corpo, etc.
 
+## Exercícios de Fixação
+Como exercício de fixação do conteúdo, o aluno deverá acessar o site (https://www.w3schools.com/html/default.asp) e navegar nos exemplos interativos de construções básicas do HTML. O Aluno poderá encontrar muitas dúvidas e não compreender muito do que está sendo visto, o que não é um problema, pois no decorrer do curso todas essas dúvidas poderam ser sanadas.
